@@ -11,7 +11,7 @@ Oito anos se passam....
 
 Jhon um policial que está de folga percebe algo errado na fatura do seu cartão de crédito. Ele liga para operadora do cartão e é atendido por Ana que é perfeitamente simpática.
 
-Durante a solução do problema de Jhon eles conversam assuntos do dia a dia e Ana fala um pouco sobre seu filho e sobre sua rotina de trabalho. Ana diz que não se lembra muito bem o que acontece nos dias anteriores. Durante o atendimento Ana está sendo monitorada pelo departamento de qualidade da central de atendimento. O Monitor de qualidade olha para a tela do seu computador e percebe aceleração do coração de Ana! Sim, há um monitor que exibe sinais vitais do corpo de Ana. (Estranho não¿)
+Durante a solução do problema de Jhon eles conversam assuntos do dia a dia e Ana fala um pouco sobre seu filho e sobre sua rotina de trabalho. Ana diz que não se lembra muito bem o que acontece nos dias anteriores. Durante o atendimento Ana está sendo monitorada pelo departamento de qualidade da central de atendimento. O Monitor de qualidade olha para a tela do seu computador e percebe aceleração do coração de Ana! Sim, há um monitor que exibe sinais vitais do corpo de Ana. (Estranho não?)
 
 O monitor parece escrever um e-mail e realmente está! Um médico recebe o e-mail e diante de uma grande tela que exibe informações sobre o corpo, cérebro e sinais vitais de Ana, ele faz algo que parece estabilizar o batimento do coração de Ana. Ana consegue resolver o problema de Jhon e encerra a ligação.
 
@@ -58,7 +58,7 @@ Jhon resolve ligar para a prestadora do seu cartão de crédito, mas agora se pa
 
 Jhon recebe uma ligação do seu superior que o informa que ele estava sendo procurando por suspeita de fraude de cartão de crédito. Jhon dá risadas e diz que isso é loucura. O superior de Jhonn envia a ele, por celular, provas que o incriminam de estar fraudando cartões de créditos e que usou seu poder como policial para clonar cartões.
 
-(Quem melhor para clonar cartão que um policial com acesso a dados pessoais da população ¿ )
+(Quem melhor para clonar cartão que um policial com acesso a dados pessoais da população ? )
 
 [**INICIO**](https://github.com/Wanderson304/SerieAtendente/wiki).................................................................................................................................................................[**Episódio: 2**>>](https://github.com/Wanderson304/Serie-Atendente/wiki/1%C2%BA-Temp.-Epis%C3%B3dio-2)
 
