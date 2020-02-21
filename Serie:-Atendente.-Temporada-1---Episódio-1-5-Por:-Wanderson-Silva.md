@@ -1,6 +1,8 @@
-Serie: Atendente.
-Temporada 1 - Episódio 1/5
-Por: Wanderson Silva
+
+**Serie:** _Atendente_ <br>
+**Temporada:** _01_ <br>
+**Episódio:** _1/5_ <br>
+ 
 
 O ano é 2050! Conforme a previsão a AI (Inteligência artificial foi implantada em vários setores de atendimento: Postos de gasolina, Farmácia e operadoras de cartão de créditos)
 
@@ -62,6 +64,5 @@ Jhon recebe uma ligação do seu superior que o informa que ele estava sendo pro
 
 Continua.....
 
-Há 400 pg. Sobre essa história! Preciso ter um público para continuar escrevendo.
-Compartilhem...
+**Por:** _Wanderson Silva_
 
