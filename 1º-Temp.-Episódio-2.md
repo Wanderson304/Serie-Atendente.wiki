@@ -1,4 +1,4 @@
-**Série** _Atendente_  **Temporada:**  _1_  **Episódio:** _2_<br>
+**Série:** _Atendente_  **Temporada:**  _1_  **Episódio:** _2_<br>
 
 **Disponível** _em 10/03/2020 ás 00:00_
 
