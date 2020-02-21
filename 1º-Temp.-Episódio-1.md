@@ -37,7 +37,7 @@ Nesse momento acontece um silêncio total. A ligação é encerrada e Anna fica 
 
 Após a situação Ana é levada para uma sala com seus superiores e é ameaçada de ser demitida caso não esqueça tudo o que aconteceu e volta-se a ser uma boa atendente como sempre foi nos últimos oito anos.
 
-Mas uma vez Ana está no coletivo voltando para casa. Desta vez ela tentar não fechar os olhos, mas é involuntário. Nos dias seguintes Ana percebe que fecha os olhos sempre no mesmo local Em um momento cronológico.
+Mas uma vez Ana está no coletivo voltando para casa. Desta vez ela tentar não fechar os olhos, mas é involuntário. Nos dias seguintes Ana percebe que fecha os olhos sempre no mesmo local em um momento cronológico.
 
 Jhon ficou ainda mais intrigado e resolve ir até a empresa a qual Ana prestava serviços. Demorou um pouco para encontrar pois a prestadora de serviços do seu cartão terceirizava os serviços. Jhon encontra o local, mas não vê o coletivo que Ana havia citado em sua conversa. Também percebe que a empresa é bem pequena para um Call Center.
 
