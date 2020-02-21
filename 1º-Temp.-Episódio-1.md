@@ -59,7 +59,7 @@ Jhon recebe uma ligação do seu superior que o informa que ele estava sendo pro
 
 (Quem melhor para clonar cartão que um policial com acesso a dados pessoais da população ¿ )
 
-[**INICIO**](https://github.com/Wanderson304/SerieAtendente/wiki).......................................................................................................................................................................[**Episódio: 2**>>](https://github.com/Wanderson304/Serie-Atendente/wiki/1%C2%BA-Temp.-Epis%C3%B3dio-2)
+[**INICIO**](https://github.com/Wanderson304/SerieAtendente/wiki).................................................................................................................................................................[**Episódio: 2**>>](https://github.com/Wanderson304/Serie-Atendente/wiki/1%C2%BA-Temp.-Epis%C3%B3dio-2)
 
 **Por:** _Wanderson Silva_
 
