@@ -1,1 +1,1 @@
-**Serie:** _Atendente_  **Temporada:**  _1_  **Episódio:**_2_<br>
+**Serie:** _Atendente_  **Temporada:**  _1_  **Episódio:** _2_<br>
