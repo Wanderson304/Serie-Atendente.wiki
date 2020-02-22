@@ -58,7 +58,7 @@ Jhon resolve ligar para a prestadora do seu cartão de crédito, mas agora se pa
 
 Jhon recebe uma ligação do seu superior que o informa que ele está sendo procurando por suspeita de fraude de cartão de crédito. Jhon dá risadas e diz que isso é loucura. O superior de Jhonn envia a ele, por celular, provas que o incriminam de estar fraudando cartões de créditos e que usou seu poder como policial para clonar cartões.
 
-(Quem melhor para clonar cartão que um policial com acesso a dados pessoais da população ? )
+(Quem melhor para clonar cartão de crédito que um policial com acesso a dados pessoais da população ? )
 
 [**INICIO**](https://github.com/Wanderson304/SerieAtendente/wiki).................................................................................................................................................................[**Episódio: 2**>>](https://github.com/Wanderson304/Serie-Atendente/wiki/1%C2%BA-Temp.-Epis%C3%B3dio-2) <br>
 
