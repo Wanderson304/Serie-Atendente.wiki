@@ -56,7 +56,7 @@ Ao tentar encontrar o médico que declarou a morte de Ana descobre que ele havia
 
 Jhon resolve ligar para a prestadora do seu cartão de crédito, mas agora se passando por outra pessoa. Usando engenharia social ele obteve informações da atendente Andreia a qual o atendeu cordialmente, ele consegue o que precisava. Ele pede a um colega de trabalho que consulte os dados da Andreia. No dia seguinte Jhon vê no jornal local que seu colega foi morto em uma ocorrência policial, mas que os dados que ele pediu estão no apartamento do seu colega.
 
-Jhon recebe uma ligação do seu superior que o informa que ele estava sendo procurando por suspeita de fraude de cartão de crédito. Jhon dá risadas e diz que isso é loucura. O superior de Jhonn envia a ele, por celular, provas que o incriminam de estar fraudando cartões de créditos e que usou seu poder como policial para clonar cartões.
+Jhon recebe uma ligação do seu superior que o informa que ele está sendo procurando por suspeita de fraude de cartão de crédito. Jhon dá risadas e diz que isso é loucura. O superior de Jhonn envia a ele, por celular, provas que o incriminam de estar fraudando cartões de créditos e que usou seu poder como policial para clonar cartões.
 
 (Quem melhor para clonar cartão que um policial com acesso a dados pessoais da população ? )
 
