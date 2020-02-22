@@ -13,15 +13,15 @@ Jhon tenta explicar ao superior sobre o local onde fica a empresa de atendimento
 Jhon pede para que seu superior ligue para a central de cartões de crédito. O superior de Jhon usa engenharia social para obter dados da atendente. Em seguida o superior de Jhon localiza a atendente em redes sociais e inclusive o endereço onde ela mora e mostra a Jhon que a atendente existe. 
 
 Jhon fala sobre a perseguição quando esteve lá pela primeira vez, mas o superior de Jhon mostra a ele as câmeras de segurança do local por onde Jhon foi perseguido e não há nada além de muita calmaria.
-Jhon ainda está sendo acusado de fraudar cartões de créditos e por isso precisa manter-se anônimo até provar sua inocência. O superior de Jhon explica que a confusão que ele 
+Jhon ainda está sendo acusado de fraudar cartões de créditos e por isso precisa manter-se anônimo até provar sua inocência. 
 
-provocou foi com uma das maiores empresa de atendimento ao cliente do mundo e pede a ele para esquecer tudo o que aconteceu e voltar ao trabalho assim que tudo for resolvido.
+O superior de Jhon explica que a confusão que ele provocou foi com uma das maiores empresa de atendimento ao cliente do mundo e pede a ele para esquecer tudo o que aconteceu e voltar ao trabalho assim que tudo for resolvido.
 
 Jhon percebe que está sendo perseguido, mas que não querem machuca-lo.
 
 Após uma semana do ocorrido, Ana ainda está confusa. A empresa a qual trabalha percebe a situação e executa um plano. A empresa mostra a ela que ela está mais que viva. Ela é levada, acompanhada por uma psicóloga, para ver seu filho na escola, porém Ana não fala com ele pois a psicóloga diz que é melhor não tirar a concentração do garoto durante a aula. Ana é levada para ver o bairro onde mora. Ela fica mais aliviada e convencida que tudo não passou de um desgaste emocional e cansaço físico a qual gerou perturbação em sua mente.
 
-O chefe de Jhon o leva a psicóloga da equipe policial. A psicóloga tenta coletar tudo que Jhon sabe sobre Ana. Ele diz que notou um erro da cobrança da fatura do seu cartão de crédito e ligou para central para tirar dúvidas. A piscícola questiona a Jhon sobre os casos que ele estava trabalhando nos últimos meses e Jhon revela está investigando o prefeito sobre acusações de lavagem de dinheiro. Jhon diz que o prefeito é suspeito de dá acesso a grandes empresas ao Blockchain da cidade 
+O chefe de Jhon o leva a psicóloga da equipe policial. A psicóloga tenta coletar tudo que Jhon sabe sobre Ana. Ele diz que notou um erro na cobrança da fatura do seu cartão de crédito e ligou para central para tirar dúvidas. Jhon diz baixinho:"Eu não deveria ter aceito esse cartão de crédito daquela mulher". A piscícola questiona a Jhon sobre os casos que ele estava trabalhando nos últimos meses e Jhon revela está investigando o prefeito sobre acusações de lavagem de dinheiro. Jhon diz que o prefeito é suspeito de dá acesso a grandes empresas ao Blockchain da cidade 
 
 Em 2050 as informações têm um valor absurdo para empresas de varejos e bancos e a engenharia de dados é usada por 100% das empresas em todo mundo e em todos setores e segmentos de mercado. O Blockchain é a forma mais segura de manter os dados longe de criminosos pois além de segura os dados estão divido em vários locais e podem ser recuperados após um desastre. Devido a um grande avanço das leis de proteção de dados de todos os países vender dados pessoais se tornou um crime e foi incluído no código penal de vários países.
 
