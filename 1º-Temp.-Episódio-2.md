@@ -8,7 +8,7 @@ Jhon olha para seu superior com um olha de quem diz: “Talvez você tenha razã
 
 O superior de Jhon confirma que a mulher a qual ele pesquisou realmente se chama Ana e que tudo não passou de um mal intendido. Pois a mulher realmente morreu. Ele mostra fotos do garoto com uma mulher e explica que a mãe do menino morreu há oito anos em um acidente atropelada por um carro ao tentar salvar o garoto, mas insiste em dizer quer Ana a qual ele falou na central de cartão de crédito e a Ana que ele pesquisou não são a mesma pessoa. O superior mostra fotos da Ana a qual ele conversou ao telefone, porém pede a ele para não se aproximar pois está sendo procurado e tentar se aproximar dela poderia ser caracterizado como assédio ou perseguição e agravar ainda mais a situação. Jhon concorda.
 
-Jhon tenta explicar ao superior sobre o local onde fica a empresa de atendimento pois não há nada lá. Jhon e o superior vão até o local e agora. Jhon vê o coletivo e muitas pessoas entrando na empresa. O superior de Jhon explica que quando ele estava lá pela primeira vez não havia expediente.
+Jhon tenta explicar ao superior sobre o local onde fica a empresa de atendimento pois não há nada lá. Jhon e o superior vão até o local. Agora Jhon vê o coletivo e muitas pessoas entrando na empresa. O superior de Jhon explica que quando ele estava lá pela primeira vez não havia expediente.
 
 Jhon pede para que seu superior ligue para a central de cartões de crédito. O superior de Jhon usa engenharia social para obter dados da atendente. Em seguida o superior de Jhon localiza a atendente em redes sociais e inclusive o endereço onde ela mora e mostra a Jhon que a atendente existe. 
 
