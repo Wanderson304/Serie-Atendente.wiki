@@ -4,7 +4,7 @@ O superior de Jhon pede para velo em um local longe da cidade. Jhon tenta explic
 
 O superior de Jhon diz que ele precisa ir a psicóloga pois está tendo alucinações e que pode ter confundido os dados entre as mulheres. O superior diz que Jhon tem se esforçado e trabalhado muito e a pressão das responsabilidades estão provocando desgaste físico e emocional gerado alucinações...
 
-Jhon olha para seu superior com um olha de quem diz: “Talvez você tenha razão”
+Jhon olha para seu superior com um olha de quem diz: “Talvez você tenha razão!”
 
 O superior de Jhon confirma que a mulher a qual ele pesquisou realmente se chama Ana e que tudo não passou de um mal intendido. Pois a mulher realmente morreu. Ele mostra fotos do garoto com uma mulher e explica que a mãe do menino morreu há oito anos em um acidente atropelada por um carro ao tentar salva-lo o garoto, mas insiste em dizer quer Ana a qual ele falou na central de cartão de crédito e a Ana que ele pesquisou não são a mesma pessoa. O superior mostra fotos da Ana a qual ele conversou ao telefone, porém pede a ele para não se aproximar pois está sendo procurado e tentar se aproximar dela poderia ser caracterizado como assédio ou perseguição e agravar ainda mais a situação. Jhon concorda.
 
