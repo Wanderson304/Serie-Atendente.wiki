@@ -7,3 +7,5 @@ Jhon é um Policial que trabalha na equipe de elite de investigações da sua ci
 [...............................................................................................................................................................................**Episódio: 1** >>](https://github.com/Wanderson304/Serie-Atendente/wiki/1%C2%BA-Temp.-Epis%C3%B3dio-1)
 
 ![](https://media-exp1.licdn.com/dms/image/C4D22AQEOvAWlPdoYDw/feedshare-shrink_800/0?e=1585180800&v=beta&t=W1NnUMRPF-n5Wv5HPNDmfaU1RA7Ko7PUpw_E0es4mg0)
+
+[Contribua para que eu possa continuar escrevendo](http://vaka.me/911929) <br>
