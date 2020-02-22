@@ -54,7 +54,7 @@ Jhon agora está determinado a desvendar o mistério. Ele está em sua mesa de t
 
 Ao tentar encontrar o médico que declarou a morte de Ana descobre que ele havia morrido em um acidente de carro. Jhon percebe que está sendo monitorando. Ele tenta encontrar o filho de Ana, porém é surpreendido ao saber que ele viajou para fora do país!
 
-Jhon resolve ligar para a prestadora do seu cartão de crédito, mas agora se passando por outra pessoa. Usando engenharia social ele obteve informações da atendente Andreia a qual o atendeu cordialmente, ele consegue o que precisava. Ele pede a um colega de trabalho que consulte os dados da Andreia. No dia seguinte Jhon vê no jornal local que seu colega foi morto em uma ocorrência policial, mas que os dados que ele pediu estava no apartamento do seu colega.
+Jhon resolve ligar para a prestadora do seu cartão de crédito, mas agora se passando por outra pessoa. Usando engenharia social ele obteve informações da atendente Andreia a qual o atendeu cordialmente, ele consegue o que precisava. Ele pede a um colega de trabalho que consulte os dados da Andreia. No dia seguinte Jhon vê no jornal local que seu colega foi morto em uma ocorrência policial, mas que os dados que ele pediu estão no apartamento do seu colega.
 
 Jhon recebe uma ligação do seu superior que o informa que ele estava sendo procurando por suspeita de fraude de cartão de crédito. Jhon dá risadas e diz que isso é loucura. O superior de Jhonn envia a ele, por celular, provas que o incriminam de estar fraudando cartões de créditos e que usou seu poder como policial para clonar cartões.
 
