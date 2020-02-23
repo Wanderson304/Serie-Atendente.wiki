@@ -1,4 +1,4 @@
-**Série:** _Atendente_  **Temporada:**  _1_  **Episódio:** _3_<br>
+**Série:** _Atendente_  **Temporada:**  _1_  **Episódio:** _3_ - _Marionetes_<br>
 
 Disponível até 25/02/2020
 
