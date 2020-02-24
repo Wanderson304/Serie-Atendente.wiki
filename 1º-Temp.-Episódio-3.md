@@ -2,7 +2,7 @@
 
 Jhon mesmo confuso aceita a ideia que precisa de tratamento. Ainda na sede da academia de polícia onde foi atendido pela psicóloga ele toma a primeira doze do medicamento receitado pela psicóloga. Porém Jhon ainda precisa prestar depoimentos do porque usar engenharia social ao ligar para central de suporte a cartão de créditos. Jhon também está sendo acusado de invasão de privacidade (Isso em 2050 se tornou um crime muito sério) pois acessou dados de um cidadão em uma ocasião que estava fora do protocolo. 
 
-As acusações sobre Jhon são validas pois em 2050 o tudo que se referem a dados é tratado com muita severidade pelas autoridades de proteção a dados. 
+As acusações contra Jhon são validas pois em 2050 o tudo que se referem a dados é tratado com muita severidade pelas autoridades de proteção a dados. 
 
 Jhon é um membro importante da equipe de elite da polícia e devido a isso tem todo o apoio da academia de polícia que disponibiliza uma ótima equipe de advogados para defender Jhon. Jhon está prestes a conhecer Edgar! 
 
