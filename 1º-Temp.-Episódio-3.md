@@ -12,7 +12,7 @@ Jhon foi a corregedoria prestar depoimento sobre as acusações e junto com ele 
 
 A empresa de prestação de serviço a cliente que Jhon está tendo problemas enviou dois advogados e o próprio Edgar, executivo chefe do setor de automação de atendimento da empresa, também está presente. É uma ocasião rara pois o Edgar nunca participou de uma situação semelhante.
 
-Não é um tribunal, mas acusações envolvendo privacidade de dados em 2050! É tratado com muita delicadeza por um complexo procedimento de depoimentos e apresentação de provas. Tudo é dirigido por uma equipe de auditória de dados (Sejam os dados pessoais ou corporativos) todos estão em uma sala que mais parece um tribunal. Jhon está ao lado do Dr. Wilson em frente a dois Juízes e uma delegado civil. Como em um tribunal um dos Juízes inicia a leitura dos acontecimentos em ordem cronológica. 
+Não é um tribunal, mas acusações envolvendo privacidade de dados em 2050! São tratadas com muita delicadeza por um complexo procedimento de depoimentos e apresentação de provas. Tudo é dirigido por uma equipe de auditória de dados (Sejam os dados pessoais ou corporativos) todos estão em uma sala que mais parece um tribunal. Jhon está ao lado do Dr. Wilson em frente a dois Juízes e uma delegado civil. Como em um tribunal um dos Juízes inicia a leitura dos acontecimentos em ordem cronológica. 
 
 Aproveitando o momento em que todos estão atentos ao Juiz o Dr. Wilson surpreende Jhon ao abrir uma pasta discretamente e fazendo gestos com os olhos pede a Jhon que leia da forma mais discreta possível em voz baixa pois o Juiz está relatando o caso. Ao observar o papel Jhon percebe ser uma carta.
 
