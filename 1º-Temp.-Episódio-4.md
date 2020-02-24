@@ -1,4 +1,4 @@
-**Série:** _Atendente_  **Temporada:**  _1_  **Episódio:** _4_<br>
+**Série:** _Atendente_  **Temporada:**  _1_  **Episódio:** _4_ - _Déjà vu_<br>
 
 Disponível após alcançarmos a meta da vaquinha [**Clique aqui para ajudar**](https://www.vakinha.com.br/vaquinha/serie-atendente) <br>
 
