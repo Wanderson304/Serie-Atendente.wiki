@@ -30,7 +30,7 @@ Os Juízes absorvem todas as acusações contra Jhon, porém verificam que ainda
 
 Edgar olha para Jhon com um olhar de quem gostaria de matar Jhon naquele mesmo local. Jhon não confia mais em ninguém e agora está determinado a saber tudo sobre Ana. Porém deve agir com cautela.
 
-O Dr. Willson entrega algo na mão e Jhon. Ele coloca a encomenda dentro do vidro de medicamento. 
+O Dr. Willson entrega algo para Jhon. Jhon esconde a encomenda dentro do vidro de medicamento. 
  
 [**<< Episódio: _2_**](https://github.com/Wanderson304/Serie-Atendente/wiki/1%C2%BA-Temp.-Epis%C3%B3dio-2).............................................................................................................................................[**Episódio: _4_ >>**](https://github.com/Wanderson304/Serie-Atendente/wiki/1%C2%BA-Temp.-Epis%C3%B3dio-4)
 
