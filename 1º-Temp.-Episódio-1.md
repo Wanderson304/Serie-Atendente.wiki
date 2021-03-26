@@ -62,7 +62,7 @@ Jhon recebe uma ligação do seu superior que o informa que ele está sendo proc
 
 [**INICIO**](https://github.com/Wanderson304/SerieAtendente/wiki).................................................................................................................................................................[**Episódio: 2**>>](https://github.com/Wanderson304/Serie-Atendente/wiki/1%C2%BA-Temp.-Epis%C3%B3dio-2) <br>
 
-[**Contribua para que eu possa continuar escrevendo**](http://vaka.me/911929) <br>
+
 
 **Por:** _Wanderson Silva_
 
