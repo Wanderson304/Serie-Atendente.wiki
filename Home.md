@@ -8,4 +8,3 @@ Jhon é um Policial que trabalha na equipe de elite de investigações da sua ci
 
 ![](https://media-exp1.licdn.com/dms/image/C4D22AQEOvAWlPdoYDw/feedshare-shrink_800/0?e=1585180800&v=beta&t=W1NnUMRPF-n5Wv5HPNDmfaU1RA7Ko7PUpw_E0es4mg0)
 
-[Contribua para que eu possa continuar escrevendo](http://vaka.me/911929) <br>
