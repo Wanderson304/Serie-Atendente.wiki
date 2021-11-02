@@ -15,7 +15,7 @@ Durante a solução do problema de Jhon eles conversam assuntos do dia a dia e A
 
 O monitor parece escrever um e-mail e realmente está! Um médico recebe o e-mail e diante de uma grande tela que exibe informações sobre o corpo, cérebro e sinais vitais de Ana, ele faz algo que parece estabilizar o batimento do coração de Ana. Ana consegue resolver o problema de Jhon e encerra a ligação.
 
-Ana está no coletivo indo para casa e fecha os olhos para descansar. Ao abrir os olhos Ana se vê retornando ao trabalho. Todos os dias são assim! Ana não avança para casa. E nunca se recorda do dia anterior.
+Ana estar no coletivo indo para casa e fecha os olhos para descansar. Ao abrir os olhos Ana se vê retornando ao trabalho. Todos os dias são assim! Ana não avança para casa. E nunca se recorda do dia anterior.
 
 No dia seguinte Ana recebe orientações da equipe de qualidade sobre o limite de interação com os clientes e é alertada para que seja mais profissional e não passe informações sobre sua vida pessoal.
 
@@ -23,7 +23,7 @@ Jhon ficou curioso após a conversa com a atendente e resolve descobrir mais sob
 
 Tudo estava bem até Jhon descobrir que Ana foi declarada como morta a oito anos. Avançando sobre sua pesquisa ele descobre que realmente Ana tem um filho e ao acompanhar a rotina do garoto não o vê com sua mãe e sempre com uma mulher que parece ser cuidadora do garoto.
 
-Jhon está muito curioso e resolver ligar para a central do seu cartão para falar com Ana.
+Jhon está muito curioso e resolve ligar para a central do seu cartão para falar com Ana.
 
 Ao citar na ligação que gostaria de falar com Ana a situação parece ficar estranha. A atendente que fala com Jhon insiste em ajuda-lo, mas ele preferi conversar com Ana. Jhon tem permissão para falar com Ana, mas agora toda a conversa está sendo monitorada por médicos, engenheiros de sistema e analistas de segurança da informação em tempo real. Todos estão olhando para um telão onde é exibido várias funções vitais do corpo de Anna e detalhes sobre sua rotina até o coletivo.
 
