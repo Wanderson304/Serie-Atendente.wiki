@@ -1,5 +1,6 @@
 
-**Série:** _Atendente_  **Temporada:**  _1_ **Episódio:** _1 - O gênesis_<br>
+**Série:** _Atendente_  <br>
+**Temporada:**  _1_ **Episódio:** _1 - O gênesis_<br>
 
 O ano é 2050! Conforme a previsão a AI (Inteligência artificial foi implantada em vários setores de atendimento: Postos de gasolina, Farmácia e operadoras de cartão de créditos)
 
