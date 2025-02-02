@@ -1,4 +1,5 @@
-**Série:** _Atendente_  **Temporada:**  _1_  **Episódio:** _2_ - _As alucinações_<br>
+**Série:** _Atendente_  <br> 
+**Temporada:**  _1_  **Episódio:** _2_ - _As alucinações_<br>
 
 O superior de Jhon pede para velo em um local longe da cidade. Jhon tenta explicar ao seu superior que foi atendido por uma mulher na central de suporte do seu cartão de crédito, mas ao procura-la na base de dados ([Blockchain](https://pt.wikipedia.org/wiki/Blockchain)) da população verificou que ela foi declara como morta há oito anos.
 
