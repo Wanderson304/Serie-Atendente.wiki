@@ -1,4 +1,5 @@
-**Série:** _Atendente_  **Temporada:**  _1_  **Episódio:** _3_ - _Marionetes_<br>
+**Série:** _Atendente_  <br>
+**Temporada:**  _1_  **Episódio:** _3_ - _Marionetes_<br>
 
 Jhon mesmo confuso aceita a ideia que precisa de tratamento. Ainda na sede da academia de polícia onde foi atendido pela psicóloga ele toma a primeira dose do medicamento receitado pela psicóloga. Porém Jhon ainda precisa prestar depoimentos do porque usar engenharia social ao ligar para central de suporte a cartão de créditos. Jhon também está sendo acusado de invasão de privacidade (Isso em 2050 se tornou um crime muito sério) pois acessou dados de um cidadão em uma ocasião que estava fora do protocolo. 
 
